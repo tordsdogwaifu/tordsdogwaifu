@@ -6,4 +6,6 @@ c+h always welcome x3
 
 i love tord🤤
 
+ill do rhis in a bit woof
+
 kind of inactive here..........
